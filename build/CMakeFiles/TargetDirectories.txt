@@ -1,0 +1,3 @@
+C:/Users/george/Desktop/C project/Cmake_exercise/build/CMakeFiles/main.dir
+C:/Users/george/Desktop/C project/Cmake_exercise/build/CMakeFiles/edit_cache.dir
+C:/Users/george/Desktop/C project/Cmake_exercise/build/CMakeFiles/rebuild_cache.dir
